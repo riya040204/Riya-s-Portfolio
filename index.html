@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f18b55" />
+    <meta
+      name="description"
+      content="Riya Patel — software engineer, builder and product thinker. A portfolio told through one changing sky."
+    />
+    <title>Riya Patel — A Day in My World</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="sky" id="sky" aria-hidden="true">
+      <div class="sun" id="sun"></div>
+      <div class="moon"></div>
+      <div class="stars" id="stars"></div>
+      <div class="cloud cloud-a"></div>
+      <div class="cloud cloud-b"></div>
+      <div class="mountain mountain-back"></div>
+      <div class="mountain mountain-mid"></div>
+      <div class="mountain mountain-front"></div>
+      <div class="ground-glow"></div>
+    </div>
+    <div class="grain"></div>
+    <div class="progress-track"><span id="progress"></span></div>
+    <header class="nav">
+      <a class="signature" href="#home"
+        ><span>R</span><span class="signature-name">RIYA PATEL</span></a
+      >
+      <nav id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a
+        ><a href="#projects">Projects</a><a href="#experience">Experience</a
+        ><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      </nav>
+      <a
+        class="resume"
+        href="assets/Riya-Patel-Resume.pdf"
+        target="_blank"
+        rel="noreferrer"
+        >RESUME <b>↗</b></a
+      >
+      <button class="menu" id="menu" aria-label="Toggle menu">☰</button>
+    </header>
+    <div class="chapter-rail">
+      <span id="chapterNumber">01</span><i></i
+      ><span id="chapterName">HOME</span>
+      <div class="chapter-dots">
+        <a class="dot active" href="#home"></a><a class="dot" href="#about"></a
+        ><a class="dot" href="#projects"></a
+        ><a class="dot" href="#experience"></a><a class="dot" href="#skills"></a
+        ><a class="dot" href="#contact"></a>
+      </div>
+    </div>
+    <main>
+      <section class="page hero" id="home" data-chapter="HOME">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="tiny-sun"></span> A DAY IN MY WORLD · 01 / 06
+          </p>
+          <p class="hello">Hello, I'm</p>
+          <h1>Riya Patel<span class="cursor">.</span></h1>
+          <p class="role">
+            SOFTWARE ENGINEER <i>·</i> BUILDER <i>·</i> PROBLEM SOLVER
+          </p>
+          <p class="intro">
+            I’m a Computer Science (Gaming Technology) student at VIT who loves
+            turning ambitious ideas into useful software — from AI-powered
+            products to resilient backend systems.
+          </p>
+          <div class="actions">
+            <a class="pill primary" href="#projects">EXPLORE MY WORK <b>↗</b></a
+            ><a class="pill glass" href="#about">A LITTLE ABOUT ME <b>↓</b></a>
+          </div>
+        </div>
+        <div class="hero-photo-wrap">
+          <img
+            src="assets/riya-overlook.webp"
+            alt="Riya at a scenic hillside overlook"
+            class="hero-photo"
+          />
+          <div class="photo-note">
+            somewhere between<br />curiosity & possibility <span>✳</span>
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <span>SCROLL TO WATCH THE DAY CHANGE</span
+          ><span class="scroll-cue">↓</span><span>01 — 06</span>
+        </div>
+      </section>
+
+      <section class="page about" id="about" data-chapter="ABOUT">
+        <div class="section-kicker">
+          02 / 06 <span>THE PERSON BEHIND THE BUILDS</span>
+        </div>
+        <div class="about-layout">
+          <div class="about-copy">
+            <p class="eyebrow">A LITTLE ABOUT ME</p>
+            <h2>Curious mind.<br /><em>Builder's heart.</em></h2>
+            <p class="body-copy">
+              I'm a final-year Computer Science student who loves exploring how
+              things work — then turning that curiosity into something people
+              can use. I enjoy the space where engineering, data and product
+              thinking meet.
+            </p>
+            <p class="body-copy">
+              From resilient backend systems to interactive applications, I like
+              taking an idea apart, understanding the details and putting it
+              back together better.
+            </p>
+            <div class="traits">
+              <span>✳ Always learning</span><span>↗ Big-picture thinker</span
+              ><span>⌘ Hands-on builder</span>
+            </div>
+            <div class="education-card">
+              <div>
+                <small>VIT BHOPAL UNIVERSITY · 2023—2027</small
+                ><b>B.Tech · Computer Science & Engineering</b
+                ><span>Gaming Technology</span>
+              </div>
+              <strong>8.71 <small>/ 10 CGPA</small></strong>
+            </div>
+          </div>
+          <div class="photo-stack">
+            <figure class="polaroid photo-one">
+              <img
+                src="assets/riya-hillside.webp"
+                alt="Riya enjoying a scenic hillside"
+              />
+              <figcaption>
+                out here, collecting perspectives <span>♡</span>
+              </figcaption>
+            </figure>
+            <figure class="polaroid photo-two">
+              <img src="assets/riya-night.webp" alt="Riya at a night event" />
+              <figcaption>a little sparkle after sunset ✦</figcaption>
+            </figure>
+            <span class="handwritten">that's me!</span>
+          </div>
+        </div>
+        <div class="about-foot">
+          <span>THOUGHTFUL BY DESIGN</span><span>CURIOUS BY DEFAULT</span
+          ><span>ALWAYS IN PROGRESS ↗</span>
+        </div>
+      </section>
+
+      <section class="page projects" id="projects" data-chapter="PROJECTS">
+        <div class="section-kicker">
+          03 / 06 <span>THINGS I'VE BROUGHT TO LIFE</span>
+        </div>
+        <div class="section-title-row">
+          <div>
+            <p class="eyebrow">SELECTED WORK</p>
+            <h2>Ideas into <em>impact.</em></h2>
+          </div>
+          <p class="section-aside">
+            A few projects that represent what I love doing: solving problems,
+            connecting systems and making technology useful.
+          </p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card featured">
+            <div class="project-visual visual-trace">
+              <div class="visual-label">SYSTEM RESILIENCE / 001</div>
+              <div class="trace-lines">
+                <i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <div class="trace-window">
+                <span>TRACEFORGE / LIVE TELEMETRY</span><b>p95 latency</b
+                ><strong>45.38 <small>ms</small></strong>
+                <div class="mini-bars">
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+              </div>
+            </div>
+            <div class="project-text">
+              <div>
+                <small>CHAOS ENGINEERING · OBSERVABILITY</small>
+                <h3>TraceForge</h3>
+                <p>
+                  A platform for controlled failure experiments, trace
+                  exploration and understanding system resilience.
+                </p>
+              </div>
+              <button class="details" data-project="traceforge">
+                DISCOVER PROJECT ↗
+              </button>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-sentinel">
+              <div class="visual-label">THREAT INTELLIGENCE / 002</div>
+              <div class="radar"><i></i><i></i><i></i></div>
+              <div class="radar-sweep"></div>
+            </div>
+            <div class="project-text">
+              <div>
+                <small>FULL STACK · INVESTIGATION</small>
+                <h3>SENTINELX WinterShield</h3>
+                <p>
+                  A threat intelligence and financial investigation platform.
+                </p>
+              </div>
+              <button class="details" data-project="sentinelx">
+                DISCOVER PROJECT ↗
+              </button>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-bond">
+              <div class="visual-label">FINANCIAL ENGINEERING / 003</div>
+              <div class="bond-orb">B<span>OND</span></div>
+              <div class="bond-bars">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+            <div class="project-text">
+              <div>
+                <small>PYTHON · PRICING · FINANCIAL ANALYTICS</small>
+                <h3>BondIQ</h3>
+                <p>
+                  A bond analytics engine for cash flows, day-count conventions
+                  and pricing.
+                </p>
+              </div>
+              <button class="details" data-project="bondiq">
+                DISCOVER PROJECT ↗
+              </button>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-crypto">
+              <img
+                class="project-shot"
+                src="assets/cryptoflow.webp"
+                alt="CryptoFlow analytics dashboard screenshot"
+              />
+              <div class="visual-label">DATA ENGINEERING / 004</div>
+              <div class="coin">₿</div>
+              <div class="data-ribbons"><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="project-text">
+              <div>
+                <small>DATA PIPELINES · POSTGRESQL</small>
+                <h3>CryptoFlow</h3>
+                <p>
+                  A structured cryptocurrency data platform spanning ingestion,
+                  storage and analytics.
+                </p>
+              </div>
+              <button class="details" data-project="cryptoflow">
+                DISCOVER PROJECT ↗
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual visual-route">
+              <img
+                class="project-shot"
+                src="assets/saferoute.webp"
+                alt="SafeRoute AI interface screenshot"
+              />
+              <div class="visual-label">SAFER MOBILITY / 005</div>
+              <svg viewBox="0 0 500 200" class="route-svg">
+                <path
+                  d="M20 165 C100 165 100 35 205 78 S310 170 365 95 S430 25 480 32"
+                />
+                <circle cx="20" cy="165" r="6" />
+                <circle cx="480" cy="32" r="6" />
+              </svg>
+              <div class="route-tag">SAFER PATH / FOUND</div>
+            </div>
+            <div class="project-text">
+              <div>
+                <small>GEO-SPATIAL · ROUTING</small>
+                <h3>SafeRoute AI</h3>
+                <p>
+                  Safety-aware routing concept using environmental and
+                  contextual signals.
+                </p>
+              </div>
+              <button class="details" data-project="saferoute">
+                DISCOVER PROJECT ↗
+              </button>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-intell">
+              <img
+                class="project-shot"
+                src="assets/intellmeet.webp"
+                alt="IntellMeet sign-in interface screenshot"
+              />
+              <div class="visual-label">COLLABORATION / 006</div>
+              <div class="meet-orbit"><span>✳</span><i></i><i></i><i></i></div>
+              <div class="meet-label">INTELLMEET</div>
+            </div>
+            <div class="project-text">
+              <div>
+                <small>AI · WEBRTC · ENTERPRISE</small>
+                <h3>IntellMeet</h3>
+                <p>
+                  An AI-powered enterprise meeting experience built around
+                  collaboration and communication.
+                </p>
+              </div>
+              <button class="details" data-project="intellmeet">
+                DISCOVER PROJECT ↗
+              </button>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-agri">
+              <img
+                class="project-shot"
+                src="assets/agrisense.webp"
+                alt="AgriSense AI crop and sensor dashboard"
+              />
+              <div class="visual-label">PRECISION AGRICULTURE / 007</div>
+            </div>
+            <div class="project-text">
+              <div>
+                <small>AI · IOT · AGRICULTURE</small>
+                <h3>AgriSense AI</h3>
+                <p>
+                  A smart agriculture dashboard presenting crop context, sensor
+                  readings and actionable field advisories.
+                </p>
+              </div>
+              <button class="details" data-project="agrisense">
+                DISCOVER PROJECT ↗
+              </button>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-lumen">
+              <img
+                class="project-shot"
+                src="assets/lumen.webp"
+                alt="Lumen skincare storefront screenshot"
+              />
+              <div class="visual-label">DIGITAL COMMERCE / 008</div>
+            </div>
+            <div class="project-text">
+              <div>
+                <small>REACT · PRODUCT EXPERIENCE</small>
+                <h3>Lumen</h3>
+                <p>
+                  A minimalist skincare storefront concept with a product-led
+                  brand experience and skin quiz journey.
+                </p>
+              </div>
+              <button class="details" data-project="lumen">
+                DISCOVER PROJECT ↗
+              </button>
+            </div>
+          </article>
+        </div>
+        <div class="project-endnote">
+          MORE EXPERIMENTS, REPOSITORIES & LEARNINGS
+          <a
+            href="https://github.com/riya040204"
+            target="_blank"
+            rel="noreferrer"
+            >VISIT MY GITHUB ↗</a
+          >
+        </div>
+      </section>
+
+      <section
+        class="page experience"
+        id="experience"
+        data-chapter="EXPERIENCE"
+      >
+        <div class="section-kicker">
+          04 / 06 <span>EVERY CHAPTER BUILDS THE NEXT</span>
+        </div>
+        <div class="experience-layout">
+          <div>
+            <p class="eyebrow">THE JOURNEY SO FAR</p>
+            <h2>Still growing.<br /><em>Always building.</em></h2>
+            <p class="body-copy">
+              Every internship, project and challenge has added another layer to
+              how I think, build and work with others.
+            </p>
+            <div class="journey-photo">
+              <img
+                src="assets/riya-overlook.webp"
+                alt="Riya looking out over the hills"
+              /><span>KEEP LOOKING FORWARD ↗</span>
+            </div>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="year">MAY — AUG 2026</span>
+              <div>
+                <b>Full-Stack Web Development Intern · Zidio Development</b>
+                <p>
+                  Bengaluru, India · Built IntellMeet with MERN, WebRTC,
+                  Socket.IO and AI-powered transcription and summaries.
+                </p>
+              </div>
+              <i></i>
+            </div>
+            <div class="timeline-item">
+              <span class="year">2026</span>
+              <div>
+                <b>Projects & hackathons</b>
+                <p>
+                  Building products, experimenting and learning through hands-on
+                  challenges.
+                </p>
+              </div>
+              <i></i>
+            </div>
+            <div class="timeline-item">
+              <span class="year">2025 — 2026</span>
+              <div>
+                <b>Independent engineering & hackathons</b>
+                <p>
+                  Built projects across threat intelligence, safer mobility,
+                  data engineering and financial analytics.
+                </p>
+              </div>
+              <i></i>
+            </div>
+            <div class="timeline-item">
+              <span class="year">2023 — 2027</span>
+              <div>
+                <b>B.Tech · Computer Science Engineering</b>
+                <p>VIT Bhopal University · Gaming Technology · CGPA 8.71/10</p>
+              </div>
+              <i></i>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page skills" id="skills" data-chapter="SKILLS">
+        <div class="section-kicker">
+          05 / 06 <span>THE THINGS I BUILD WITH</span>
+        </div>
+        <div class="skills-heading">
+          <p class="eyebrow">MY ENGINEERING UNIVERSE</p>
+          <h2>Different tools.<br /><em>One curious mind.</em></h2>
+          <p class="body-copy">
+            I enjoy learning the right tool for the problem — and understanding
+            how the pieces fit together.
+          </p>
+        </div>
+        <div class="skill-orbit">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="orbit-core">
+            <span>&lt;/&gt;</span><small>MAKE IT WORK</small>
+          </div>
+          <div class="skill-chip chip-python"><b>Py</b> Python</div>
+          <div class="skill-chip chip-react"><b>Re</b> React</div>
+          <div class="skill-chip chip-js"><b>JS</b> JavaScript</div>
+          <div class="skill-chip chip-fast"><b>Fa</b> FastAPI</div>
+          <div class="skill-chip chip-db"><b>DB</b> PostgreSQL</div>
+          <div class="skill-chip chip-docker"><b>Do</b> Docker</div>
+          <div class="skill-chip chip-spark"><b>Sp</b> Spark</div>
+          <div class="skill-chip chip-cloud"><b>☁</b> Cloud & DevOps</div>
+        </div>
+        <div class="skill-groups">
+          <div>
+            <small>01 / BUILD</small><b>Full-stack development</b>
+            <p>React · Node.js · FastAPI · REST APIs</p>
+          </div>
+          <div>
+            <small>02 / ENGINEER</small><b>Backend & data systems</b>
+            <p>Python · PostgreSQL · MariaDB · Spark</p>
+          </div>
+          <div>
+            <small>03 / SHIP</small><b>Platform & infrastructure</b>
+            <p>Docker · Kubernetes · AWS · CI/CD</p>
+          </div>
+          <div>
+            <small>04 / EXPLORE</small><b>Intelligent applications</b>
+            <p>AI/ML · WebRTC · Geo-spatial data</p>
+          </div>
+        </div>
+        <div class="credentials">
+          <div class="credentials-head">
+            <div>
+              <p class="eyebrow">SELECTED CREDENTIALS</p>
+              <h3>Learning, <em>in practice.</em></h3>
+            </div>
+            <span>CURATED · NOT A CERTIFICATE DUMP</span>
+          </div>
+          <div class="credential-grid">
+            <div class="credential">
+              <small>ORACLE · SEP 2025 — SEP 2027</small
+              ><b>OCI 2025 Certified Generative AI Professional</b
+              ><span>Cloud · Generative AI</span>
+            </div>
+            <div class="credential">
+              <small>AMAZON WEB SERVICES · SEP 2025</small
+              ><b>AWS Technical Essentials</b><span>Cloud foundations</span>
+            </div>
+            <a
+              class="credential"
+              href="https://www.coursera.org/account/accomplishments/certificate/8YZVCMJLWWNT"
+              target="_blank"
+              rel="noreferrer"
+              ><small>COURSERA · NOV 2025</small><b>Intro to AR/VR/MR/XR</b
+              ><span>Technologies, applications & issues ↗</span></a
+            >
+            <div class="credential">
+              <small>VITYARTHI · SEP 2025</small><b>Programming in Java</b
+              ><span>Core Java concepts</span>
+            </div>
+          </div>
+          <div class="recognition">
+            <span>HACKATHON & COMMUNITY RECOGNITION</span
+            ><b>Winter Hacks · WeMakeDevs (Dec 2026)</b
+            ><b>Adobe University Hackathon · Unstop (Aug 2026)</b
+            ><b>EY Techathon 6.0 · Round 2 (Apr 2026)</b>
+          </div>
+        </div>
+      </section>
+
+      <section class="page contact" id="contact" data-chapter="CONTACT">
+        <div class="contact-content">
+          <p class="eyebrow">
+            <span class="tiny-moon"></span> 06 / 06 · THE DAY ENDS, THE IDEAS
+            DON'T
+          </p>
+          <h2>Under the same sky,<br /><em>let's build something.</em></h2>
+          <p class="contact-copy">
+            Have a thoughtful problem, an interesting opportunity, or just want
+            to talk about building things? I'd love to hear from you.
+          </p>
+          <div class="contact-buttons">
+            <a class="pill primary" href="mailto:rp.riyapatel20@gmail.com"
+              >SAY HELLO <b>↗</b></a
+            ><a
+              class="pill glass"
+              href="https://www.linkedin.com/in/riya-patel-a0a636313/"
+              target="_blank"
+              rel="noreferrer"
+              >LINKEDIN <b>↗</b></a
+            >
+            >
+          </div>
+          <div class="socials">
+            <a
+              href="https://www.linkedin.com/in/riya-patel-a0a636313/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LINKEDIN ↗</a
+            >
+            ><a href="#" data-edit="linkedin">LINKEDIN ↗</a
+            ><a
+              href="https://github.com/riya040204"
+              target="_blank"
+              rel="noreferrer"
+              >GITHUB ↗</a
+            ><a
+              href="assets/Riya-Patel-Resume.pdf"
+              target="_blank"
+              rel="noreferrer"
+              >RESUME ↗</a
+            >
+          </div>
+        </div>
+        <div class="night-note">
+          THANK YOU FOR STAYING<br />UNTIL THE STARS CAME OUT <span>✦</span>
+        </div>
+        <footer>
+          <span>RIYA PATEL © <span id="year"></span></span
+          ><span>MADE WITH CURIOSITY & A LITTLE SUNSET MAGIC</span
+          ><a href="#home">BACK TO THE TOP ↑</a>
+        </footer>
+      </section>
+    </main>
+    <div class="modal" id="modal" aria-hidden="true">
+      <div class="modal-shade" data-close></div>
+      <div class="modal-box" role="dialog" aria-modal="true">
+        <button class="modal-x" data-close>×</button
+        ><small id="modalEyebrow">PROJECT DETAILS</small>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+        <div id="modalStack" class="modal-stack"></div>
+        <div id="modalLinks" class="modal-links"></div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
